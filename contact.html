@@ -17,13 +17,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet">
 
-    <title>Junior Front-End Developer | Natasha Moyane</title>
+    <title>Contact | Natasha Moyane</title>
 </head>
 <body>
     <header>
-        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary d-flex">
   <div class="container-fluid">
-    <a class="navbar-brand" href="index.html"><img src="/img/logo.png" alt="" width="20%"></a>
+    <a class="navbar-brand logo" href="index.html"><img src="/img/logo.png" alt="" width="20%"></a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
     </button>
@@ -50,16 +50,41 @@
 </nav>
     </header>
 
-<div class="container-section">
- 
-        <div class="container-content">
+<section class="contact-section">
+ <div class="row">
+  <div class="col-md-6">
             <h1 class="mb-4 text-center">Let's get in touch!</h1>
             <h3 class="text-center">Email</h3>
-            <p class="text-center"><a href="mailto:moyanenatasha@gmail.com" title="Email Natasha">moyanenatasha@gmail.com</a></p>
+            <p class="text-center email"><a href="mailto:moyanenatasha@gmail.com" title="Email Natasha">moyanenatasha@gmail.com</a></p>
             <h3 class="text-center">LinkedIn</h3>
             <p class="text-center"><a href="https://www.linkedin.com/in/moyanenatasha/" target="_blank"
                     title="LinkedIn page">Natasha Moyane</a></p>
-      </div>
+</div>  
+<div class="col-md-6">
+<form action="mailto:moyanenatasha@gmail.com" method="post" enctype="text/plain" class="container p-4 border rounded shadow-sm mt-4" style="max-width: 500px;">
+  <div class="mb-3">
+    <label for="name" class="form-label">Name</label>
+    <input type="text" class="form-control" id="name" name="name" required>
+  </div>
+
+  <div class="mb-3">
+    <label for="email" class="form-label">Email address</label>
+    <input type="email" class="form-control" id="email" name="email" required>
+  </div>
+
+  <div class="mb-3">
+    <label for="message" class="form-label">Message</label>
+    <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
+  </div>
+
+  <button type="submit" class="btn btn-primary w-50">Send Message</button>
+</form>
+
+
+</div>
+
+</div>            
+                  </section>
 
     <footer>
         <div class="d-flex justify-content-center social-links">

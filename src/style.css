@@ -4,20 +4,36 @@ Bricolage Grotesque
 */
 :root{--heading:"Bricolage Grotesque",sans-serif;
       --default-font:"Bricolage Grotesque",serif;
-    --default-button-colour:plum;}
+    --default-button-colour:plum;
+--secondary-color:rgb(224, 222, 222);
+--first-color:black;}
 
 body{font-family: var(--default-font);
 }
  
 /*navbar*/
-.logo{max-width: 150px;}
+.logo{
+  max-height: 20%;
+  
+}
 
-.nav-item li{display: inline;}
+.nav-item {
+  padding: 0 20px;
+  font-weight: bold;
+  font-family: var(--heading);
+}
+
+
+.active {
+  color: purple !important;
+}
+
+.navbar-nav{margin-left: 30%;}
 
 
   /*Home*/    
 .hero{
-       background: black;
+       background: var(--first-color);
        padding: 200px 20px;
 }
 
@@ -29,13 +45,14 @@ body{font-family: var(--default-font);
        text-align: center;
 }
 
-.hero h1{font-size: 45px;
+.hero h1{font-size: 65px;
          font-family: var(--heading);
          color: white;
 }
 
 .hero h2{color: rgb(253, 229, 245);
          margin-bottom: 60px;
+         font-size: 50px;
 }
 
 .inner-heading{border: 0px solid white;
@@ -85,8 +102,8 @@ body{font-family: var(--default-font);
 /*preview*/
 
 .preview-container{
-    padding: 60px 20px;
-    background-color: rgb(224, 222, 222);
+    padding: 40px 20px;
+    background-color: var(--secondary-color);
 }
 
 .project-heading{font-family: var(--heading);
@@ -104,14 +121,14 @@ body{font-family: var(--default-font);
 
 
 .project-description h2{font-family: var(--heading);
-                        font-size: 10px;
+                        font-size: 35px;
                         font-weight: bold;
             
                     
 }
 
 .project-description p{font-family: serif;
-                    font-size: 5px;
+                    font-size: 20x;
                     font-weight: lighter;
 }
 
@@ -119,16 +136,38 @@ body{font-family: var(--default-font);
 
 
 
-.btn-branding-outline{
-  color: var(--default-button-colour);
-  border-radius: 1px solid black;
-  border-radius: 4px;
-  font-size: 18px;
-  line-height: 27px;
-  padding: 15px 30px;
-  text-transform: uppercase;}
+.learn-btn{
+ padding: 10px 5px;
+         border-radius: 5px;
+         text-align: center;
+         background-color: var(--default-button-colour);
+         color: aliceblue;
+         text-decoration: none;}
 
   /*about*/
+  .about-section{padding: 20px 200px;
+    background: var(--secondary-color);
+}
+
+.summary{margin-top: 100px;
+margin-left: 70px;}
+
+.summary h1{font-family: var(--heading);
+font-size: 45px;}
+.summary h2{font-family: var(--default-font);}
+.summary p{font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+font-size: 23px;}
+
+.about-section img{margin-left: 200px;
+margin-top: 50px;}
+
+.project-btn{padding: 15px 30px;
+         border-radius: 5px;
+         text-align: center;
+         background-color: var(--default-button-colour);
+         color: aliceblue;
+         text-decoration: none;}
+
 
   /*work*/
   .scroll-container {
@@ -141,3 +180,110 @@ body{font-family: var(--default-font);
             height: 100%; /* Make images responsive to the container's height */
             margin-right: 10px; /* Space between images */
         }
+
+ .project-section{padding: 100px 20px;
+background: var(--secondary-color);} 
+
+.project-section img{max-width: 60%;}   
+
+.project-section h1{font-family:  var(--heading);}
+
+.project-section a{text-decoration: none;
+color: var(--default-button-colour);}
+
+.project-section a:hover{color: blueviolet;}
+
+.certificate-section{padding: 50px 20px;
+background: black;}
+
+
+ /*resume*/  
+ .resume{padding: 100px 10px;}
+ 
+ /*contact*/
+ .contact-section{padding: 200px 20px;
+background: var(--secondary-color);}
+
+.contact-section h1{font-family: var(--heading);
+font-size: 60px;
+font-weight: bold;}
+
+.contact-section h3{font-family: var(--default-font);
+font-size: 50px;}
+
+.contact-section a{color: palevioletred;
+    text-decoration: none;
+font-size: 40px;}
+
+
+/*footer*/
+footer{padding: 15px;
+background: #ebe9ea;}
+
+
+
+footer .social-links a {
+    margin: 0 20px;
+    color: var(--branding-color);
+    background: var(--secondary-color);
+    padding: 10px 14px;
+    font-size: 36px;
+    border-radius: 50%;
+    transition: all 150ms ease-in-out;
+}
+
+footer .social-links a:hover {
+    color: purple;
+    background: var(--branding-color);
+}
+
+footer .source-link {
+    color: var(--branding-color);
+    text-decoration: none;
+}
+
+footer .source-link:hover {
+    color: #272142;
+}
+
+@media (max-width: 960px) {
+  body {
+    padding: 0;
+    text-align: center;
+  }
+  h1 {
+    font-size: 35px;
+    line-height: 2;
+  }
+  h2 {
+    font-size: 44px;
+  }
+  .hero {
+    padding: 40px 20px;
+  }
+
+  .preview-container{text-align: center;
+}
+
+.preview-container h2{font-size: 20px;}
+
+.project-description{padding: 10px 5px;}
+
+.about-section{margin: 0px;
+padding: 15px 10px;}
+
+
+  .about-section img{margin-top: 20px;
+width: 100%;
+text-align: center;
+margin-left: 50%;
+margin-bottom: 20px;}
+
+.email {
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  word-break: break-all;
+}
+
+footer{text-align: center;}
+}
