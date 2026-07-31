@@ -13,12 +13,12 @@ body{font-family: var(--default-font);
  
 /*navbar*/
 .logo{
-  max-height: 20%;
+  max-height: 8%;
   
 }
 
 .nav-item {
-  padding: 0 20px;
+  padding: 0 15px;
   font-weight: bold;
   font-family: var(--heading);
 }
@@ -28,13 +28,13 @@ body{font-family: var(--default-font);
   color: purple !important;
 }
 
-.navbar-nav{margin-left: 30%;}
+.navbar-nav{margin-left:8%;}
 
 
   /*Home*/    
 .hero{
        background: var(--first-color);
-       padding: 200px 20px;
+       padding: 500px 20px;
 }
 
 .outer-heading{
@@ -53,7 +53,11 @@ body{font-family: var(--default-font);
 .hero h2{color: rgb(253, 229, 245);
          margin-bottom: 60px;
          font-size: 50px;
+         margin-top: 50px;
 }
+
+.hero h3{font-size: 68px;
+margin-bottom: 60px;}
 
 .inner-heading{border: 0px solid purple;
                height: 50px;
@@ -257,15 +261,24 @@ footer .source-link:hover {
     line-height: 2;
   }
   h2 {
-    font-size: 44px;
+    font-size: 40px;
+  }
+  .hero h3{font-size: 34px;
+margin-bottom: 30px;}
   }
   .hero {
     padding: 40px 20px;
   }
 
   .preview-container{text-align: center;
-}
 
+  
+}
+.inner-heading{border: 0px solid purple;
+               height: 25px;
+               line-height: 25px;
+               color: purple;
+}
 .preview-container h2{font-size: 20px;}
 
 .project-description{padding: 10px 5px;}
@@ -287,4 +300,4 @@ margin-bottom: 20px;}
 }
 
 footer{text-align: center;}
-}
+  }
