@@ -34,7 +34,7 @@ body{font-family: var(--default-font);
   /*Home*/    
 .hero{
        background: var(--first-color);
-       padding: 500px 20px;
+       padding: 200px 20px;
 }
 
 .outer-heading{
@@ -166,6 +166,12 @@ font-size: 23px;}
 .about-section img{margin-left: 200px;
 margin-top: 50px;}
 
+.col-md-4 {
+        flex: 0 0 auto;
+        width: 30%;
+        margin-top: 75px;
+    }
+
 .project-btn{padding: 15px 30px;
          border-radius: 5px;
          text-align: center;
@@ -288,9 +294,9 @@ padding: 15px 10px;}
 
 
   .about-section img{margin-top: 20px;
-width: 100%;
+width: 50%;
 text-align: center;
-margin-left: 50%;
+margin-left: 20%;
 margin-bottom: 20px;}
 
 .email {
@@ -300,4 +306,4 @@ margin-bottom: 20px;}
 }
 
 footer{text-align: center;}
-  }
+  
